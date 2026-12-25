@@ -1,9 +1,13 @@
 # Environnement virtuel créé par UV
 .venv/
+.vibe/
+Downloads/
+YoutubeMediaStudio.7z
 
 # Fichiers compilés Python
 __pycache__/
 *.py[cod]
+
 
 # Artefacts de construction
 build/
@@ -23,8 +27,3 @@ tools/
 .ytdlp-nightly
 
 # Serveur PO Token installé depuis l'application
-Downloads/
-*.7z
-.vibe/
-.vibe/agents/python-expert.toml
-Downloads/
