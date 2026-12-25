@@ -1,0 +1,30 @@
+# Environnement virtuel créé par UV
+.venv/
+
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+
+# Artefacts de construction
+build/
+dist/
+*.egg-info/
+
+# Fichiers sensibles : ne JAMAIS publier vos cookies YouTube
+cookies.txt
+
+# Journaux
+*.log
+
+# Serveur PO Token installé depuis l'application
+tools/
+
+# Fichier témoin « yt-dlp nightly »
+.ytdlp-nightly
+
+# Serveur PO Token installé depuis l'application
+Downloads/
+*.7z
+.vibe/
+.vibe/agents/python-expert.toml
+Downloads/
